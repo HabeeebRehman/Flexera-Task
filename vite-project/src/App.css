@@ -1,0 +1,78 @@
+:root {
+  --surface: rgba(255, 255, 255, 0.9);
+  --surface-strong: #ffffff;
+  --surface-border: rgba(148, 163, 184, 0.24);
+  --panel-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+}
+
+header,
+footer,
+nav,
+main {
+  width: 100%;
+}
+
+header {
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+main {
+  padding: 0 1.25rem 2rem;
+}
+
+footer {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+button,
+select,
+input,
+textarea {
+  transition: all 0.16s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.35);
+  outline-offset: 3px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+thead th {
+  text-align: left;
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background: rgba(99, 102, 241, 0.05);
+}
+
+table th,
+table td {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+@media (min-width: 768px) {
+  main {
+    padding: 0 2rem 2.5rem;
+  }
+}
